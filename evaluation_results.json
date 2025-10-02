@@ -1,0 +1,10 @@
+{
+  "success_rate": 0.0,
+  "avg_reward": 21939.864666516023,
+  "avg_steps": 117.0,
+  "avg_speed": 19.82905982905985,
+  "constraint_violations": {
+    "foot_angle": 68.0,
+    "turning_angle": 0.0
+  }
+}
